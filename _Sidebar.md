@@ -12,6 +12,7 @@
 
 > [3. Visto Bueno de Solicitudes de Compra]()
 > > [3.1. Aprobar o rechazar solicitudes](https://github.com/kplian/sis_adquisiciones/wiki/3.1.-Aprobar-o-Rechazar-Solicitudes)
+
 > > [3.2 Diagrama GANTT](https://github.com/kplian/sis_adquisiciones/wiki/3.2.-Diagrama-GANTT)  
 
 > [4 Proceso de Compra](https://github.com/kplian/sis_adquisiciones/wiki/4.-Proceso-de-Compra)
