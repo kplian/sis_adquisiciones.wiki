@@ -10,13 +10,14 @@
 
 > > [2.4.Enviar el proceso para autorización de Gerencia de Área](https://github.com/kplian/sis_adquisiciones/wiki/2.4.-Enviar-el-proceso-para-autorizaci%C3%B3n-de-Gerencia-de-%C3%81rea)
 
-> [3. Visto Bueno de Solicitudes de Compra]()
+> [3. Visto Bueno de Solicitudes de Compra]
 > > [3.1. Aprobar o rechazar solicitudes](https://github.com/kplian/sis_adquisiciones/wiki/3.1.-Aprobar-o-Rechazar-Solicitudes)
 
 > > [3.2. Diagrama GANTT](https://github.com/kplian/sis_adquisiciones/wiki/3.2.-Diagrama-GANTT)  
 
 > [4. Proceso de Compra](https://github.com/kplian/sis_adquisiciones/wiki/4.-Proceso-de-Compra)
 > > [4.1. Cotizaciones](https://github.com/kplian/sis_adquisiciones/wiki/4.1-Cotizaciones)
+
 > > [4.2. Plan de Pagos](https://github.com/kplian/sis_adquisiciones/wiki/4.2-Plan-de-Pagos)
 
 > [5. Solicitud de Pago](https://github.com/kplian/sis_adquisiciones/wiki/5-Solicitud-de-Pago)
